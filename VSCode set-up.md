@@ -58,16 +58,17 @@ Create `.vscode/settings.json` and set `python.pythonPath` to the venv you just 
 
 ## Configure project settings
 
-It is important to configure certain project-level settings such as the code formatter and line length. You can do this either in the folder settings at `.vscode/settings.json` or your workspace settings, by adding these options:
+It is important to configure certain project-level settings such as which code formatter to use. All Python projects use the `black` formatter. You can do this either in the folder settings at `.vscode/settings.json` or your workspace settings, by adding these options:
 
 ```json
 {
-  "python.formatting.provider": "black",
-  "python.formatting.blackArgs": ["--line-length", "100"]
+  "python.formatting.provider": "black"
 }
 ```
 
-Here are some additional recommend settings to simplify the formatting process:
+Note that `black` itself is configured separately in `pyproject.toml` as part of version control. Currently the only change from `black`'s "sensible defaults" is to bump the line length up from `88` to `100`.
+
+Here are some additional recommend settings to help streamline the development process:
 
 ```json
 {
