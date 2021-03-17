@@ -1,6 +1,7 @@
 > **Table of contents:**
 >
+> - [[Contribution workflow]]
+> - [[Extension structure]]
 > - [[Repository outline]]
 > - [[Software stack]]
-> - [[Contribution workflow]]
 > - [[VSCode set-up]]
