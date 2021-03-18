@@ -66,13 +66,13 @@ It is important to configure certain project-level settings such as which code f
 }
 ```
 
-Note that `black` itself is configured separately in `pyproject.toml` as part of version control. Currently the only change from `black`'s "sensible defaults" is to bump the line length up from `88` to `100`.
+Note that `black` itself is configured separately in `pyproject.toml` as part of version control.
 
 Here are some additional recommend settings to help streamline the development process:
 
 ```json
 {
-  "editor.rulers": [100],
+  "editor.rulers": [88],
   "editor.formatOnSave": true,
   "editor.codeActionsOnSave": {
     "source.organizeImports": true
